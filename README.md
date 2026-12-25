@@ -37,7 +37,7 @@ Total: **5,127** lines of code across **40** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,938 · **Forks**: 314 · **Open issues**: 4 · **Contributors**: 5
+- **Stars**: 5,940 · **Forks**: 313 · **Open issues**: 4 · **Contributors**: 5
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **5,127** lines of code across **40** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 0 | 6 | 0 | 1 | 0 | 17 |
-| 360d | 2025-12-29 | 1 | 10 | 0 | 4 | 0 | 83 |
-| last720d | 2025-01-03 | 1 | 10 | 0 | 4 | 0 | 93 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 0 | 6 | 0 | 1 | 0 | 17 |
+| 360d | 2025-12-30 | 1 | 10 | 0 | 4 | 0 | 83 |
+| last720d | 2025-01-04 | 1 | 10 | 0 | 4 | 0 | 93 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for lottie lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:32:16Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:39:41Z._
